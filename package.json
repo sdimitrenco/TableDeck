@@ -482,5 +482,8 @@
   "galleryBanner": {
     "color": "#12263f",
     "theme": "dark"
+  },
+  "overrides": {
+    "minimatch": "^11.0.8"
   }
 }
