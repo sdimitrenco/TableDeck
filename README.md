@@ -1,5 +1,7 @@
 # TableDeck
 
+[![CI](https://github.com/sdimitrenco/TableDeck/actions/workflows/ci.yml/badge.svg)](https://github.com/sdimitrenco/TableDeck/actions/workflows/ci.yml)
+
 A database client for PostgreSQL, MySQL and MariaDB inside VS Code: browse the schema, run SQL and edit rows in a grid.
 
 > TableDeck is a preview. Mark production connections as read-only until you trust it with your data.
@@ -64,6 +66,8 @@ SSH tunnels, editing console results, CSV import, schema diagrams and comparison
 `npm test` runs the unit tests. The driver tests create and drop tables, so point them only at disposable servers whose password is `secret`. MySQL also needs a database called `app`:
 
     TEST_PG_PORT=55432 TEST_MYSQL_PORT=53306 npm test
+
+To release, bump the version in `package.json` and `package-lock.json` with `npm version --no-git-tag-version`, add a section to `CHANGELOG.md`, commit, then push a matching tag such as `v0.3.0`. GitHub Actions tests, builds and publishes the release.
 
 ## License
 
